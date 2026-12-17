@@ -1,14 +1,14 @@
 ---
-title: "Paper Title Number 1"
+title: "The Constitutional Controversy of Abortion Rights in the United States: An Analysis of Dobbs v. Jackson Women’s Health Organization and Its Implications"
 collection: publications
 category: manuscripts
-permalink: /publication/2009-10-01-paper-title-number-1
-excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
-date: 2009-10-01
-venue: 'Journal 1'
-slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
-paperurl: 'https://academicpages.github.io/files/paper1.pdf'
-bibtexurl: 'https://academicpages.github.io/files/bibtex1.bib'
-citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
+permalink: /publication/2023-dobbs-abortion-rights
+date: 2023-04-01
+venue: "Soochow Journal of Political Science"
+paperurl: "https://scups.ppo.scu.edu.tw/upload/f20231108161849hqfbi1.pdf"
+citation: "<b>Wang, Y.-C.</b>, & Wu, C.-L. (2023). The constitutional controversy of abortion rights in the United States: An analysis of <i>Dobbs v. Jackson Women’s Health Organization</i> and its implications. <i>Soochow Journal of Political Science</i>, <i>41</i>(1), 1–37. (In Chinese)"
 ---
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
+
+**中文標題**：美國墮胎權的憲政爭議：Dobbs v. Jackson Women’s Health Organization 判決與影響評析
+
+**作者**：王羽綺、吳重禮
