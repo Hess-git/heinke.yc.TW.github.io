@@ -7,6 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student in Political Science at National Taiwan University. I am broadly interested in how political and legal institutions work, and how they shape people's lives. My interests span judicial politics, law and society, and political methodology.
+I am a PhD student in Political Science at National Taiwan University. I am broadly interested in how political and legal institutions work, and how they shape public opinion. My interests span judicial politics, law and society, and political methodology.
 
 I am also working on projects about legislatures and migration.
