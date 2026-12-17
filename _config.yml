@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Yu-Chi (Heinke) Wang / Site Title"
+title                    : "Yu-Chi (Heinke) Wang"
 title_separator          : "-"
 name                     : &name "Yu-Chi (Heinke) Wang"
 description              : &ddescription "Curious about judicial politics, law and society, and political methodology. Political Science · National Taiwan University."   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -38,10 +38,10 @@ author:
   googlescholar    : "https://scholar.google.com/citations?hl=zh-TW&user=SZWoaCsAAAAJ&view_op=list_works&gmla=AD5itAqzFatH4IkuHl0ZWF1bfrtQVYkh_mY0ykf8zlFnlyXSK5Zre-rT8nNFBU-01nZZyDF9Ry0eEguDWXZPImOLeD8ABcZvZXjlDYJC57A"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : 
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : 
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -51,7 +51,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "heinke-yc-tw"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
